@@ -79,7 +79,7 @@ public class ParamXpathTests extends BaseUiTests {
         xpathUsernameInput.sendKeys(USERNAME_TEXT);
         xpathPasswordInput.sendKeys(PASSWORD_TEXT);
 
-        xpathSubmitButton.click();
+        xpathSignInButton.click();
         Assertions.assertTrue(loginErrorMessage.isDisplayed());
     }
 
